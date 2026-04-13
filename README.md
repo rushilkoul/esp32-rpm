@@ -65,8 +65,7 @@ pio init --ide vscode
 
 After initial setup:
 ```bash
-pio run    # build
-pio run -t upload      # upload
+pio run -t upload      # build & upload
 pio device monitor -b 115200     # open monitor
 ```
 
