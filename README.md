@@ -50,6 +50,7 @@ RIGHT  - 3.3V
 
 ## Software setup:
 You need python and platformIO.
+
 ```bash
 pipx install platformio
 ```
@@ -65,31 +66,21 @@ pio init --ide vscode
 
 After initial setup:
 ```bash
+pio run # initially compile and download dependencies
 pio run -t upload      # build & upload
 pio device monitor -b 115200     # open monitor
 ```
 
 
 ## Expected Output
-
-Serial monitor (115200 baud):
-
-```
-1
-1
-1
-```
-
-When magnet passes:
-
-```
-1 -> 0 -> 1
-```
+`192.168.4.1/` hosts a webpage with the live RPM count using *websockets* very cool
 
 
 
 ## next steps
 
-- [ ] implement pulse counting
-- [ ] Calculate RPM accurately
-- [ ] Build ESP32 web dashboard
+- [x] implement pulse counting
+- [x] Calculate RPM accurately
+- [x] Build ESP32 web dashboard
+ 
+All done! yay
